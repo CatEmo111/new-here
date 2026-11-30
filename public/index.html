@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#dce7f3">
+  <title>NOWHERE — Your space on the internet</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topline">
+    <div class="topline-inner">
+      <a class="wordmark" href="#" aria-label="NOWHERE início">NOWHERE<span>★</span></a>
+      <nav class="top-links" aria-label="Navegação principal">
+        <a href="#home">Início</a><a href="#profile">Meu perfil</a><a href="#friends">Amigos</a><a href="#music">Música</a>
+      </nav>
+      <button class="tiny-button" id="edit-open">Editar perfil</button>
+    </div>
+  </div>
+
+  <header class="welcome">
+    <div>
+      <p class="eyebrow">YOUR SPACE ON THE INTERNET</p>
+      <h1>Welcome to <span>NOWHERE.</span></h1>
+      <p class="welcome-sub">Seu canto. Suas regras. Seu jeito de existir na internet.</p>
+    </div>
+    <div class="welcome-stamp">EST.<br>2004<br>✦</div>
+  </header>
+
+  <main id="home" class="page-grid">
+    <aside class="column left-column">
+      <section class="panel profile-card" id="profile">
+        <div class="panel-heading"><span>USER PROFILE</span><span class="online"><i></i> ONLINE</span></div>
+        <div class="avatar-wrap">
+          <img id="avatar" src="https://placehold.co/180x180/e8e8e8/333?text=your+photo" alt="Foto de perfil">
+        </div>
+        <h2 id="display-name">your_username</h2>
+        <p id="headline" class="headline">just another face on the internet</p>
+        <div class="profile-actions">
+          <button class="action-button" id="add-friend">＋ Add friend</button>
+          <button class="action-button" id="message-button">✉ Message</button>
+        </div>
+        <div class="mini-info">
+          <p><b>Mood:</b> <span id="mood">✦ daydreaming</span></p>
+          <p><b>Member since:</b> today</p>
+          <p><b>Profile views:</b> <span id="views">001,284</span></p>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-heading">CONTACTING <span id="contact-name">USER</span></div>
+        <div class="contact-grid">
+          <button data-contact="Send a message">✉ Message</button>
+          <button data-contact="Add to friends">＋ Add friend</button>
+          <button data-contact="Add to favorites">★ Favorite</button>
+          <button data-contact="Share profile">↗ Share</button>
+        </div>
+      </section>
+
+      <section class="panel" id="music">
+        <div class="panel-heading">MY MUSIC</div>
+        <div class="music-note">♫</div>
+        <p class="music-title" id="music-title">Currently listening to...</p>
+        <p class="muted" id="music-description">add your song in profile editor</p>
+        <button class="text-button" id="music-edit">Edit music ↗</button>
+      </section>
+    </aside>
+
+    <section class="column center-column">
+      <section class="panel hero-profile">
+        <div class="hero-cover" id="cover">
+          <span class="cover-caption">★ THIS IS MY SPACE ★</span>
+        </div>
+        <div class="hero-details">
+          <div>
+            <p class="eyebrow">WELCOME TO MY PAGE</p>
+            <h2 id="hero-name">your_username's profile</h2>
+            <p id="bio">A little corner of the internet that belongs to me. Customize this page and make it yours.</p>
+          </div>
+          <div class="hero-badge">★<br><small>FRIEND<br>SPACE</small></div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-heading">MY BLURB <span>✎</span></div>
+        <div class="panel-content">
+          <p id="blurb">Hey! Welcome to my profile. Leave a message, check out my interests and make yourself at home. Don't forget to customize your own page!</p>
+        </div>
+      </section>
+
+      <section class="panel bulletin-panel">
+        <div class="panel-heading">MY BULLETINS <span>POST SOMETHING</span></div>
+        <form id="post-form" class="post-form">
+          <label class="sr-only" for="post-input">Escreva um recado</label>
+          <textarea id="post-input" maxlength="500" placeholder="What's on your mind?"></textarea>
+          <div class="post-controls"><small>Share a thought with your friends.</small><button class="primary-button" type="submit">Post bulletin ↗</button></div>
+        </form>
+        <div id="posts" class="posts-list" aria-live="polite"></div>
+      </section>
+    </section>
+
+    <aside class="column right-column">
+      <section class="panel">
+        <div class="panel-heading">INTERESTS</div>
+        <div class="panel-content interests">
+          <h3>General</h3><p id="general-interests">music, art, internet, late nights</p>
+          <h3>Music</h3><p id="music-interests">indie, pop, alternative</p>
+          <h3>Movies</h3><p id="movie-interests">cult classics & comfort movies</p>
+          <h3>Heroes</h3><p id="heroes-interests">people who create things</p>
+        </div>
+      </section>
+
+      <section class="panel" id="friends">
+        <div class="panel-heading">MY FRIEND SPACE <span id="friend-count">06</span></div>
+        <p class="friends-intro">These are the people who make this place feel like home.</p>
+        <div class="friend-grid" id="friend-grid">
+          <div class="friend"><span>✦</span><b>pixelheart</b></div>
+          <div class="friend"><span>☾</span><b>starboy</b></div>
+          <div class="friend"><span>♡</span><b>milkshake</b></div>
+          <div class="friend"><span>★</span><b>cloudnine</b></div>
+          <div class="friend"><span>✿</span><b>velvetsky</b></div>
+          <div class="friend"><span>♬</span><b>bluehour</b></div>
+        </div>
+        <button class="text-button" id="top8-button">View all friends ↗</button>
+      </section>
+
+      <section class="panel">
+        <div class="panel-heading">DETAILS</div>
+        <div class="panel-content details">
+          <p><b>Status:</b> <span id="status">just vibing</span></p>
+          <p><b>Here for:</b> friends & creativity</p>
+          <p><b>Layout:</b> classic</p>
+        </div>
+      </section>
+
+      <section class="panel quote-panel">
+        <div class="quote-mark">“</div>
+        <p>Make the internet personal again.</p>
+        <small>— NOWHERE MANIFESTO</small>
+      </section>
+    </aside>
+  </main>
+
+  <footer><span>NOWHERE © 2026</span><span>Make your space. Make it yours.</span><a href="#home">Back to top ↑</a></footer>
+
+  <dialog id="editor">
+    <form method="dialog" class="editor-shell" id="editor-form">
+      <div class="editor-header"><div><p class="eyebrow">PROFILE CUSTOMIZER</p><h2>Edit your space</h2></div><button class="close-button" value="cancel" aria-label="Fechar">×</button></div>
+      <div class="editor-fields">
+        <label>Username / display name<input id="edit-name" maxlength="32" value="your_username"></label>
+        <label>Headline<input id="edit-headline" maxlength="90" value="just another face on the internet"></label>
+        <label>Bio<textarea id="edit-bio" maxlength="500">A little corner of the internet that belongs to me.</textarea></label>
+        <label>Mood<input id="edit-mood" maxlength="50" value="✦ daydreaming"></label>
+        <label>Avatar image URL<input id="edit-avatar" type="url" placeholder="https://..."></label>
+        <label>Cover / wallpaper image URL<input id="edit-wallpaper" type="url" placeholder="https://..."></label>
+        <label>General interests<input id="edit-general" value="music, art, internet, late nights"></label>
+        <label>Music interests<input id="edit-music-interests" value="indie, pop, alternative"></label>
+        <label>Movies<input id="edit-movies" value="cult classics & comfort movies"></label>
+        <label>Heroes<input id="edit-heroes" value="people who create things"></label>
+        <label>Currently listening to<input id="edit-song" placeholder="Artist — Song"></label>
+        <label>Profile background color<input id="edit-background" type="color" value="#dce7f3"></label>
+        <label>Accent color<input id="edit-accent" type="color" value="#345a86"></label>
+        <label>Text color<input id="edit-text" type="color" value="#263445"></label>
+      </div>
+      <div class="editor-footer"><button class="secondary-button" id="reset-profile" type="button">Reset</button><button class="primary-button" id="save-profile" type="button">Save changes ✓</button></div>
+      <p class="editor-note">As mudanças são salvas neste navegador. URLs de imagens precisam ser públicas.</p>
+    </form>
+  </dialog>
+
+  <dialog id="notice">
+    <div class="notice-box"><button class="close-button notice-close" aria-label="Fechar">×</button><p class="eyebrow">NOWHERE</p><h2 id="notice-title">Hey there!</h2><p id="notice-message"></p><button class="primary-button notice-ok">Got it</button></div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
