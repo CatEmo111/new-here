@@ -1,0 +1,29 @@
+Comunidade emo retrô com:
+
+- contas reais no SQLite
+- login por usuário ou e-mail
+- senha com bcrypt
+- sessão
+- posts com foto/GIF
+- comentários com foto/GIF
+- botão de figurinhas
+- sistema para apagar os próprios posts, comentários, scraps, fotos, músicas e álbuns
+- apagar a própria conta
+- perfis personalizáveis
+- avatar por upload
+- status online/offline
+- busca de membros
+- adicionar/remover amigos
+- seguir/deixar de seguir
+- bloquear
+- scraps
+- comentários de perfil
+- Top 8
+- álbuns
+- playlist pública
+- comunidades criadas pelos usuários
+- página própria para cada comunidade
+- temas diferentes por comunidade
+- banner de comunidade
+- entrada/saída de comunidades
+- posts dentro das comunidades
